@@ -1,0 +1,6 @@
+{
+  "name": "Client-Side Image Converter",
+  "description": "Convert images between PNG, JPEG, WebP, AVIF, BMP, and TIFF 100% client-side with quality, size, and rotation controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
